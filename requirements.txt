@@ -1,0 +1,2 @@
+fontmake>=3.12
+fonttools[woff]>=4.60

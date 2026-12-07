@@ -1,6 +1,12 @@
 {
 .appVersion = "1075";
-copyright = "Copyright 2018 The Jacques Francois Project Authors (https://github.com/cyrealtype/Jacques-Francois)";
+classes = (
+{
+code = "gravecomb acutecomb circumflexcomb tildecomb macroncomb dotaccentcomb dieresiscomb ringcomb hungarumlautcomb caroncomb commaturnedabovecomb";
+name = CombiningTopAccents;
+}
+);
+copyright = "Copyright 2018 The Jacques Francois Project Authors (https://github.com/cyrealtype/Jacques-Francois), Copyright 2026 The Rosart Project Authors";
 customParameters = (
 {
 name = license;
@@ -32,7 +38,13 @@ date = "2018-02-12 11:50:07 +0000";
 designer = "Manvel Shmavonyan, Alexei Vanyashin";
 designerURL = "http://new.myfonts.com/person/Manvel_Shmavonyan/";
 disablesAutomaticAlignment = 1;
-familyName = "Jacques Francois";
+familyName = Rosart;
+features = (
+{
+code = "sub [i j]' @CombiningTopAccents by [idotless jdotless];";
+name = ccmp;
+}
+);
 fontMaster = (
 {
 alignmentZones = (
@@ -99,6 +111,16 @@ glyphs = (
 glyphname = A;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{402, 715}";
+},
+{
+name = bottom;
+position = "{395, 0}";
+}
+);
 background = {
 paths = (
 {
@@ -422,6 +444,16 @@ unicode = 00C3;
 glyphname = AE;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{551, 715}";
+},
+{
+name = bottom;
+position = "{551, 0}";
+}
+);
 hints = (
 {
 place = "{652, -86}";
@@ -587,6 +619,16 @@ unicode = 00C6;
 glyphname = B;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{354, 715}";
+},
+{
+name = bottom;
+position = "{354, 0}";
+}
+);
 hints = (
 {
 place = "{153, 135}";
@@ -709,6 +751,16 @@ unicode = 0042;
 glyphname = C;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{398, 715}";
+},
+{
+name = bottom;
+position = "{436, 0}";
+}
+);
 hints = (
 {
 place = "{60, 151}";
@@ -794,6 +846,16 @@ unicode = 00C7;
 glyphname = D;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{405, 715}";
+},
+{
+name = bottom;
+position = "{405, 0}";
+}
+);
 hints = (
 {
 place = "{143, 135}";
@@ -899,6 +961,16 @@ unicode = 0044;
 glyphname = Eth;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{405, 715}";
+},
+{
+name = bottom;
+position = "{405, 0}";
+}
+);
 hints = (
 {
 place = "{160, 98}";
@@ -1037,6 +1109,16 @@ unicode = 00D0;
 glyphname = E;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{400, 715}";
+},
+{
+name = bottom;
+position = "{400, 0}";
+}
+);
 layerId = UUID0;
 paths = (
 {
@@ -1212,6 +1294,16 @@ unicode = 00C8;
 glyphname = F;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{384, 715}";
+},
+{
+name = bottom;
+position = "{384, 0}";
+}
+);
 layerId = UUID0;
 paths = (
 {
@@ -1311,6 +1403,16 @@ unicode = 0046;
 glyphname = G;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{444, 715}";
+},
+{
+name = bottom;
+position = "{444, 0}";
+}
+);
 hints = (
 {
 place = "{60, 151}";
@@ -1404,6 +1506,16 @@ unicode = 0047;
 glyphname = H;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{431, 715}";
+},
+{
+name = bottom;
+position = "{431, 0}";
+}
+);
 layerId = UUID0;
 paths = (
 {
@@ -1553,6 +1665,16 @@ unicode = 0048;
 glyphname = I;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{209, 715}";
+},
+{
+name = bottom;
+position = "{208, 0}";
+}
+);
 layerId = UUID0;
 paths = (
 {
@@ -1706,6 +1828,16 @@ unicode = 00CC;
 glyphname = J;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{176, 715}";
+},
+{
+name = bottom;
+position = "{176, -260}";
+}
+);
 hints = (
 {
 place = "{-85, 173}";
@@ -1798,6 +1930,16 @@ unicode = 004A;
 glyphname = K;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{421, 715}";
+},
+{
+name = bottom;
+position = "{421, 0}";
+}
+);
 hints = (
 {
 place = "{139, 135}";
@@ -1947,6 +2089,16 @@ unicode = 004B;
 glyphname = L;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{398, 715}";
+},
+{
+name = bottom;
+position = "{398, 0}";
+}
+);
 hints = (
 {
 place = "{143, 135}";
@@ -2037,6 +2189,16 @@ unicode = 004C;
 glyphname = M;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{464, 715}";
+},
+{
+name = bottom;
+position = "{464, 0}";
+}
+);
 hints = (
 {
 place = "{162, 27}";
@@ -2186,6 +2348,16 @@ unicode = 004D;
 glyphname = N;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{416, 715}";
+},
+{
+name = bottom;
+position = "{416, 0}";
+}
+);
 background = {
 paths = (
 {
@@ -2361,6 +2533,16 @@ unicode = 00D1;
 glyphname = O;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{437, 715}";
+},
+{
+name = bottom;
+position = "{435, 0}";
+}
+);
 layerId = UUID0;
 paths = (
 {
@@ -2483,6 +2665,16 @@ unicode = 00D2;
 glyphname = Oslash;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{435, 715}";
+},
+{
+name = bottom;
+position = "{435, 0}";
+}
+);
 hints = (
 {
 place = "{43, 113}";
@@ -2589,6 +2781,16 @@ unicode = 00D5;
 glyphname = OE;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{614, 715}";
+},
+{
+name = bottom;
+position = "{614, 0}";
+}
+);
 hints = (
 {
 place = "{44, 113}";
@@ -2725,6 +2927,16 @@ unicode = 0152;
 glyphname = P;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{320, 715}";
+},
+{
+name = bottom;
+position = "{320, 0}";
+}
+);
 layerId = UUID0;
 paths = (
 {
@@ -2819,6 +3031,16 @@ unicode = 0050;
 glyphname = Thorn;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{324, 715}";
+},
+{
+name = bottom;
+position = "{324, 0}";
+}
+);
 hints = (
 {
 place = "{127, 97}";
@@ -2955,6 +3177,16 @@ unicode = 00DE;
 glyphname = Q;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{435, 715}";
+},
+{
+name = bottom;
+position = "{435, -238}";
+}
+);
 hints = (
 {
 place = "{65, 157}";
@@ -3031,6 +3263,16 @@ unicode = 0051;
 glyphname = R;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{394, 715}";
+},
+{
+name = bottom;
+position = "{394, 0}";
+}
+);
 layerId = UUID0;
 paths = (
 {
@@ -3144,6 +3386,16 @@ unicode = 0052;
 glyphname = S;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{314, 715}";
+},
+{
+name = bottom;
+position = "{314, 0}";
+}
+);
 layerId = UUID0;
 paths = (
 {
@@ -3221,6 +3473,16 @@ unicode = 0053;
 glyphname = T;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{398, 715}";
+},
+{
+name = bottom;
+position = "{398, 0}";
+}
+);
 layerId = UUID0;
 paths = (
 {
@@ -3298,6 +3560,16 @@ unicode = 0054;
 glyphname = U;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{468, 715}";
+},
+{
+name = bottom;
+position = "{434, 0}";
+}
+);
 layerId = UUID0;
 paths = (
 {
@@ -3464,6 +3736,16 @@ unicode = 00D9;
 glyphname = V;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{394, 715}";
+},
+{
+name = bottom;
+position = "{394, 0}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -3559,6 +3841,16 @@ unicode = 0056;
 glyphname = W;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{526, 715}";
+},
+{
+name = bottom;
+position = "{526, 0}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -3682,6 +3974,16 @@ unicode = 0057;
 glyphname = X;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{377, 715}";
+},
+{
+name = bottom;
+position = "{377, 0}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -3827,6 +4129,16 @@ unicode = 0058;
 glyphname = Y;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{392, 715}";
+},
+{
+name = bottom;
+position = "{358, 0}";
+}
+);
 hints = (
 {
 place = "{438, -146}";
@@ -3961,6 +4273,16 @@ unicode = 00DD;
 glyphname = Z;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{362, 715}";
+},
+{
+name = bottom;
+position = "{362, 0}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -4037,6 +4359,16 @@ unicode = 005A;
 glyphname = a;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{254, 429}";
+},
+{
+name = bottom;
+position = "{274, 0}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -4242,6 +4574,16 @@ unicode = 00E3;
 glyphname = ae;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{379, 429}";
+},
+{
+name = bottom;
+position = "{379, 0}";
+}
+);
 hints = (
 {
 place = "{25, 90}";
@@ -4380,6 +4722,16 @@ unicode = 00E6;
 glyphname = b;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{254, 707}";
+},
+{
+name = bottom;
+position = "{254, 0}";
+}
+);
 hints = (
 {
 place = "{86, 93}";
@@ -4475,6 +4827,16 @@ unicode = 0062;
 glyphname = c;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{255, 429}";
+},
+{
+name = bottom;
+position = "{261, 0}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -4559,6 +4921,16 @@ unicode = 00E7;
 glyphname = d;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{304, 707}";
+},
+{
+name = bottom;
+position = "{304, 0}";
+}
+);
 hints = (
 {
 place = "{368, 93}";
@@ -4679,6 +5051,16 @@ unicode = 0064;
 glyphname = eth;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{270, 705}";
+},
+{
+name = bottom;
+position = "{270, 0}";
+}
+);
 hints = (
 {
 place = "{26, 84}";
@@ -4766,6 +5148,16 @@ unicode = 00F0;
 glyphname = e;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{266, 429}";
+},
+{
+name = bottom;
+position = "{254, 0}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -4915,6 +5307,16 @@ unicode = 00E8;
 glyphname = f;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{250, 707}";
+},
+{
+name = bottom;
+position = "{250, 0}";
+}
+);
 hints = (
 {
 place = "{118, 93}";
@@ -5017,6 +5419,16 @@ unicode = 0066;
 glyphname = g;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{282, 429}";
+},
+{
+name = bottom;
+position = "{282, -275}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -5141,6 +5553,16 @@ unicode = 0067;
 glyphname = h;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{302, 707}";
+},
+{
+name = bottom;
+position = "{302, 0}";
+}
+);
 layerId = UUID0;
 paths = (
 {
@@ -5245,6 +5667,16 @@ unicode = 0068;
 glyphname = i;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{167, 631}";
+},
+{
+name = bottom;
+position = "{167, 0}";
+}
+);
 layerId = UUID0;
 paths = (
 {
@@ -5327,6 +5759,16 @@ unicode = 0069;
 glyphname = idotless;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{148, 429}";
+},
+{
+name = bottom;
+position = "{167, 0}";
+}
+);
 layerId = UUID0;
 paths = (
 {
@@ -5468,6 +5910,16 @@ unicode = 00EC;
 glyphname = j;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{82, 631}";
+},
+{
+name = bottom;
+position = "{82, -275}";
+}
+);
 hints = (
 {
 place = "{121, 93}";
@@ -5570,6 +6022,16 @@ unicode = 006A;
 glyphname = k;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{299, 707}";
+},
+{
+name = bottom;
+position = "{299, 0}";
+}
+);
 hints = (
 {
 place = "{134, 89}";
@@ -5717,6 +6179,16 @@ unicode = 006B;
 glyphname = l;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{162, 707}";
+},
+{
+name = bottom;
+position = "{162, 0}";
+}
+);
 hints = (
 {
 place = "{88, 89}";
@@ -5800,6 +6272,16 @@ unicode = 006C;
 glyphname = m;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{440, 429}";
+},
+{
+name = bottom;
+position = "{440, 0}";
+}
+);
 hints = (
 {
 place = "{126, 92}";
@@ -5964,6 +6446,16 @@ unicode = 006D;
 glyphname = n;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{333, 429}";
+},
+{
+name = bottom;
+position = "{308, 0}";
+}
+);
 layerId = UUID0;
 paths = (
 {
@@ -6087,6 +6579,16 @@ unicode = 00F1;
 glyphname = o;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{272, 429}";
+},
+{
+name = bottom;
+position = "{270, 0}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -6227,6 +6729,16 @@ unicode = 00F2;
 glyphname = oslash;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{270, 448}";
+},
+{
+name = bottom;
+position = "{270, 0}";
+}
+);
 hints = (
 {
 place = "{32, 95}";
@@ -6349,6 +6861,16 @@ unicode = 00F5;
 glyphname = oe;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{414, 429}";
+},
+{
+name = bottom;
+position = "{414, 0}";
+}
+);
 hints = (
 {
 place = "{362, 92}";
@@ -6487,6 +7009,16 @@ unicode = 0153;
 glyphname = p;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{258, 429}";
+},
+{
+name = bottom;
+position = "{258, -263}";
+}
+);
 background = {
 paths = (
 {
@@ -6692,6 +7224,16 @@ unicode = 0070;
 glyphname = thorn;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{258, 707}";
+},
+{
+name = bottom;
+position = "{258, -263}";
+}
+);
 hints = (
 {
 place = "{64, 83}";
@@ -6834,6 +7376,16 @@ unicode = 00FE;
 glyphname = q;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{304, 429}";
+},
+{
+name = bottom;
+position = "{304, -263}";
+}
+);
 hints = (
 {
 place = "{381, 85}";
@@ -6935,6 +7487,16 @@ unicode = 0071;
 glyphname = r;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{224, 429}";
+},
+{
+name = bottom;
+position = "{224, 0}";
+}
+);
 hints = (
 {
 place = "{92, 92}";
@@ -7035,6 +7597,16 @@ unicode = 0072;
 glyphname = s;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{224, 429}";
+},
+{
+name = bottom;
+position = "{224, 0}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -7132,6 +7704,16 @@ unicode = 0073;
 glyphname = germandbls;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{274, 707}";
+},
+{
+name = bottom;
+position = "{274, 0}";
+}
+);
 hints = (
 {
 place = "{81, 84}";
@@ -7250,6 +7832,16 @@ unicode = 00DF;
 glyphname = t;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{208, 494}";
+},
+{
+name = bottom;
+position = "{208, 0}";
+}
+);
 hints = (
 {
 place = "{102, 93}";
@@ -7330,6 +7922,16 @@ unicode = 0074;
 glyphname = u;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{284, 429}";
+},
+{
+name = bottom;
+position = "{300, 0}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -7513,6 +8115,16 @@ unicode = 00F9;
 glyphname = v;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{234, 429}";
+},
+{
+name = bottom;
+position = "{234, 0}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -7608,6 +8220,16 @@ unicode = 0076;
 glyphname = w;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{358, 429}";
+},
+{
+name = bottom;
+position = "{358, 0}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -7737,6 +8359,16 @@ unicode = 0077;
 glyphname = x;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{246, 429}";
+},
+{
+name = bottom;
+position = "{246, 0}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -7880,6 +8512,16 @@ unicode = 0078;
 glyphname = y;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{249, 429}";
+},
+{
+name = bottom;
+position = "{218, -275}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -8030,6 +8672,16 @@ unicode = 00FF;
 glyphname = z;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{235, 429}";
+},
+{
+name = bottom;
+position = "{235, 0}";
+}
+);
 hints = (
 {
 horizontal = 1;
@@ -13459,6 +14111,16 @@ unicode = 00AC;
 glyphname = micro;
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{300, 429}";
+},
+{
+name = bottom;
+position = "{300, -276}";
+}
+);
 hints = (
 {
 place = "{106, 83}";
@@ -14672,7 +15334,7 @@ layers = (
 anchors = (
 {
 name = _top;
-position = "{275, 429}";
+position = "{300, 429}";
 },
 {
 name = top;
@@ -15378,6 +16040,7 @@ width = 0;
 unicode = 0000;
 },
 {
+export = 0;
 glyphname = foundryicon;
 layers = (
 {
@@ -15692,6 +16355,6243 @@ layerId = UUID0;
 width = 0;
 }
 );
+},
+{
+glyphname = dotaccent;
+layers = (
+{
+components = (
+{
+name = period;
+transform = "{1, 0, 0, 1, 0, 558}";
+}
+);
+layerId = UUID0;
+width = 282;
+}
+);
+unicode = 02D9;
+},
+{
+glyphname = dotaccentcomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+position = "{141, 429}";
+},
+{
+name = top;
+position = "{141, 666}";
+}
+);
+components = (
+{
+name = dotaccent;
+}
+);
+layerId = UUID0;
+width = 282;
+}
+);
+unicode = 0307;
+},
+{
+glyphname = hungarumlaut;
+layers = (
+{
+components = (
+{
+name = acute;
+transform = "{0.8, 0, 0, 0.8, -16, 106}";
+},
+{
+name = acute;
+transform = "{0.8, 0, 0, 0.8, 152, 106}";
+}
+);
+layerId = UUID0;
+width = 675;
+}
+);
+unicode = 02DD;
+},
+{
+glyphname = hungarumlautcomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+position = "{282, 429}";
+},
+{
+name = top;
+position = "{282, 717}";
+}
+);
+components = (
+{
+name = hungarumlaut;
+}
+);
+layerId = UUID0;
+width = 675;
+}
+);
+unicode = 030B;
+},
+{
+glyphname = commaturnedabovecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+position = "{270, 429}";
+},
+{
+name = top;
+position = "{270, 717}";
+}
+);
+components = (
+{
+name = comma;
+transform = "{-0.8, 0, 0, -0.8, 383, 615}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 0312;
+},
+{
+glyphname = dotbelowcomb;
+layers = (
+{
+anchors = (
+{
+name = _bottom;
+position = "{270, 0}";
+},
+{
+name = bottom;
+position = "{270, -192}";
+}
+);
+components = (
+{
+name = period;
+transform = "{1, 0, 0, 1, 129, -178}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 0323;
+},
+{
+glyphname = commaaccentcomb;
+layers = (
+{
+anchors = (
+{
+name = _bottom;
+position = "{270, 0}";
+},
+{
+name = bottom;
+position = "{270, -270}";
+}
+);
+components = (
+{
+name = comma;
+transform = "{0.8, 0, 0, 0.8, 157, -136}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 0326;
+},
+{
+glyphname = macronbelowcomb;
+layers = (
+{
+anchors = (
+{
+name = _bottom;
+position = "{270, 0}";
+},
+{
+name = bottom;
+position = "{270, -130}";
+}
+);
+components = (
+{
+name = macron;
+transform = "{1, 0, 0, 1, 0, -698}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 0331;
+},
+{
+glyphname = caroncomb.alt;
+layers = (
+{
+components = (
+{
+name = quoteright;
+transform = "{0.85, 0, 0, 0.85, 0, 0}";
+}
+);
+layerId = UUID0;
+width = 302;
+}
+);
+},
+{
+glyphname = jdotless;
+layers = (
+{
+anchors = (
+{
+name = top;
+position = "{75, 429}";
+},
+{
+name = bottom;
+position = "{75, -275}";
+}
+);
+layerId = UUID0;
+paths = (
+{
+closed = 1;
+nodes = (
+"122 -115 LINE",
+"122 -211 OFFCURVE",
+"101 -243 OFFCURVE",
+"60 -243 CURVE SMOOTH",
+"42 -243 OFFCURVE",
+"21 -237 OFFCURVE",
+"16 -214 CURVE",
+"46 -209 OFFCURVE",
+"59 -185 OFFCURVE",
+"59 -164 CURVE SMOOTH",
+"59 -130 OFFCURVE",
+"38 -110 OFFCURVE",
+"3 -110 CURVE SMOOTH",
+"-36 -110 OFFCURVE",
+"-60 -138 OFFCURVE",
+"-60 -175 CURVE SMOOTH",
+"-60 -232 OFFCURVE",
+"-12 -275 OFFCURVE",
+"56 -275 CURVE SMOOTH",
+"180 -275 OFFCURVE",
+"210 -146 OFFCURVE",
+"210 -35 CURVE SMOOTH",
+"210 144 OFFCURVE",
+"208 216 OFFCURVE",
+"208 429 CURVE",
+"205 435 OFFCURVE",
+"199 439 OFFCURVE",
+"191 442 CURVE",
+"145 422 OFFCURVE",
+"88 408 OFFCURVE",
+"26 402 CURVE",
+"25 398 OFFCURVE",
+"24 395 OFFCURVE",
+"24 391 CURVE SMOOTH",
+"24 387 OFFCURVE",
+"25 383 OFFCURVE",
+"26 379 CURVE",
+"68 377 OFFCURVE",
+"100 371 OFFCURVE",
+"120 359 CURVE",
+"120 282 OFFCURVE",
+"121 236 OFFCURVE",
+"121 184 CURVE SMOOTH",
+"121 151 OFFCURVE",
+"121 115 OFFCURVE",
+"122 67 CURVE"
+);
+}
+);
+width = 308;
+}
+);
+unicode = 0237;
+},
+{
+glyphname = Amacron;
+layers = (
+{
+components = (
+{
+name = A;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 132, 286}";
+}
+);
+layerId = UUID0;
+width = 795;
+}
+);
+unicode = 0100;
+},
+{
+glyphname = amacron;
+layers = (
+{
+components = (
+{
+name = a;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, -16, 0}";
+}
+);
+layerId = UUID0;
+width = 507;
+}
+);
+unicode = 0101;
+},
+{
+glyphname = Cacute;
+layers = (
+{
+components = (
+{
+name = C;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 116, 286}";
+}
+);
+layerId = UUID0;
+width = 758;
+}
+);
+unicode = 0106;
+},
+{
+glyphname = cacute;
+layers = (
+{
+components = (
+{
+name = c;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -27, 0}";
+}
+);
+layerId = UUID0;
+width = 480;
+}
+);
+unicode = 0107;
+},
+{
+glyphname = Ccircumflex;
+layers = (
+{
+components = (
+{
+name = C;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, 129, 286}";
+}
+);
+layerId = UUID0;
+width = 758;
+}
+);
+unicode = 0108;
+},
+{
+glyphname = ccircumflex;
+layers = (
+{
+components = (
+{
+name = c;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, -14, 0}";
+}
+);
+layerId = UUID0;
+width = 480;
+}
+);
+unicode = 0109;
+},
+{
+glyphname = Cdotaccent;
+layers = (
+{
+components = (
+{
+name = C;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 257, 286}";
+}
+);
+layerId = UUID0;
+width = 758;
+}
+);
+unicode = 010A;
+},
+{
+glyphname = cdotaccent;
+layers = (
+{
+components = (
+{
+name = c;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 114, 0}";
+}
+);
+layerId = UUID0;
+width = 480;
+}
+);
+unicode = 010B;
+},
+{
+glyphname = Ccaron;
+layers = (
+{
+components = (
+{
+name = C;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 129, 286}";
+}
+);
+layerId = UUID0;
+width = 758;
+}
+);
+unicode = 010C;
+},
+{
+glyphname = ccaron;
+layers = (
+{
+components = (
+{
+name = c;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, -14, 0}";
+}
+);
+layerId = UUID0;
+width = 480;
+}
+);
+unicode = 010D;
+},
+{
+glyphname = Dcaron;
+layers = (
+{
+components = (
+{
+name = D;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 136, 286}";
+}
+);
+layerId = UUID0;
+width = 840;
+}
+);
+unicode = 010E;
+},
+{
+glyphname = dcaron;
+layers = (
+{
+components = (
+{
+name = d;
+},
+{
+name = caroncomb.alt;
+transform = "{1, 0, 0, 1, 480, 118}";
+}
+);
+layerId = UUID0;
+width = 696;
+}
+);
+unicode = 010F;
+},
+{
+glyphname = Emacron;
+layers = (
+{
+components = (
+{
+name = E;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 130, 286}";
+}
+);
+layerId = UUID0;
+width = 785;
+}
+);
+unicode = 0112;
+},
+{
+glyphname = emacron;
+layers = (
+{
+components = (
+{
+name = e;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, -4, 0}";
+}
+);
+layerId = UUID0;
+width = 488;
+}
+);
+unicode = 0113;
+},
+{
+glyphname = Edotaccent;
+layers = (
+{
+components = (
+{
+name = E;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 259, 286}";
+}
+);
+layerId = UUID0;
+width = 785;
+}
+);
+unicode = 0116;
+},
+{
+glyphname = edotaccent;
+layers = (
+{
+components = (
+{
+name = e;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 125, 0}";
+}
+);
+layerId = UUID0;
+width = 488;
+}
+);
+unicode = 0117;
+},
+{
+glyphname = Ecaron;
+layers = (
+{
+components = (
+{
+name = E;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 131, 286}";
+}
+);
+layerId = UUID0;
+width = 785;
+}
+);
+unicode = 011A;
+},
+{
+glyphname = ecaron;
+layers = (
+{
+components = (
+{
+name = e;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, -3, 0}";
+}
+);
+layerId = UUID0;
+width = 488;
+}
+);
+unicode = 011B;
+},
+{
+glyphname = Gcircumflex;
+layers = (
+{
+components = (
+{
+name = G;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, 175, 286}";
+}
+);
+layerId = UUID0;
+width = 848;
+}
+);
+unicode = 011C;
+},
+{
+glyphname = gcircumflex;
+layers = (
+{
+components = (
+{
+name = g;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, 13, 0}";
+}
+);
+layerId = UUID0;
+width = 514;
+}
+);
+unicode = 011D;
+},
+{
+glyphname = Gdotaccent;
+layers = (
+{
+components = (
+{
+name = G;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 303, 286}";
+}
+);
+layerId = UUID0;
+width = 848;
+}
+);
+unicode = 0120;
+},
+{
+glyphname = gdotaccent;
+layers = (
+{
+components = (
+{
+name = g;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 141, 0}";
+}
+);
+layerId = UUID0;
+width = 514;
+}
+);
+unicode = 0121;
+},
+{
+glyphname = Gcommaaccent;
+layers = (
+{
+components = (
+{
+name = G;
+},
+{
+name = commaaccentcomb;
+transform = "{1, 0, 0, 1, 174, 0}";
+}
+);
+layerId = UUID0;
+width = 848;
+}
+);
+unicode = 0122;
+},
+{
+glyphname = gcommaaccent;
+layers = (
+{
+components = (
+{
+name = g;
+},
+{
+name = commaturnedabovecomb;
+transform = "{1, 0, 0, 1, 12, 0}";
+}
+);
+layerId = UUID0;
+width = 514;
+}
+);
+unicode = 0123;
+},
+{
+glyphname = Hcircumflex;
+layers = (
+{
+components = (
+{
+name = H;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, 162, 286}";
+}
+);
+layerId = UUID0;
+width = 862;
+}
+);
+unicode = 0124;
+},
+{
+glyphname = hcircumflex;
+layers = (
+{
+components = (
+{
+name = h;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, 33, 278}";
+}
+);
+layerId = UUID0;
+width = 598;
+}
+);
+unicode = 0125;
+},
+{
+glyphname = Itilde;
+layers = (
+{
+components = (
+{
+name = I;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, -69, 286}";
+}
+);
+layerId = UUID0;
+width = 415;
+}
+);
+unicode = 0128;
+},
+{
+glyphname = itilde;
+layers = (
+{
+components = (
+{
+name = idotless;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, -130, 0}";
+}
+);
+layerId = UUID0;
+width = 329;
+}
+);
+unicode = 0129;
+},
+{
+glyphname = Imacron;
+layers = (
+{
+components = (
+{
+name = I;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, -61, 286}";
+}
+);
+layerId = UUID0;
+width = 415;
+}
+);
+unicode = 012A;
+},
+{
+glyphname = imacron;
+layers = (
+{
+components = (
+{
+name = idotless;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, -122, 0}";
+}
+);
+layerId = UUID0;
+width = 329;
+}
+);
+unicode = 012B;
+},
+{
+glyphname = Idotaccent;
+layers = (
+{
+components = (
+{
+name = I;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 68, 286}";
+}
+);
+layerId = UUID0;
+width = 415;
+}
+);
+unicode = 0130;
+},
+{
+glyphname = Jcircumflex;
+layers = (
+{
+components = (
+{
+name = J;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, -93, 286}";
+}
+);
+layerId = UUID0;
+width = 442;
+}
+);
+unicode = 0134;
+},
+{
+glyphname = jcircumflex;
+layers = (
+{
+components = (
+{
+name = jdotless;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, -194, 0}";
+}
+);
+layerId = UUID0;
+width = 308;
+}
+);
+unicode = 0135;
+},
+{
+glyphname = Kcommaaccent;
+layers = (
+{
+components = (
+{
+name = K;
+},
+{
+name = commaaccentcomb;
+transform = "{1, 0, 0, 1, 151, 0}";
+}
+);
+layerId = UUID0;
+width = 799;
+}
+);
+unicode = 0136;
+},
+{
+glyphname = kcommaaccent;
+layers = (
+{
+components = (
+{
+name = k;
+},
+{
+name = commaaccentcomb;
+transform = "{1, 0, 0, 1, 29, 0}";
+}
+);
+layerId = UUID0;
+width = 546;
+}
+);
+unicode = 0137;
+},
+{
+glyphname = Lacute;
+layers = (
+{
+components = (
+{
+name = L;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 116, 286}";
+}
+);
+layerId = UUID0;
+width = 780;
+}
+);
+unicode = 0139;
+},
+{
+glyphname = lacute;
+layers = (
+{
+components = (
+{
+name = l;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -120, 278}";
+}
+);
+layerId = UUID0;
+width = 324;
+}
+);
+unicode = 013A;
+},
+{
+glyphname = Lcommaaccent;
+layers = (
+{
+components = (
+{
+name = L;
+},
+{
+name = commaaccentcomb;
+transform = "{1, 0, 0, 1, 128, 0}";
+}
+);
+layerId = UUID0;
+width = 780;
+}
+);
+unicode = 013B;
+},
+{
+glyphname = lcommaaccent;
+layers = (
+{
+components = (
+{
+name = l;
+},
+{
+name = commaaccentcomb;
+transform = "{1, 0, 0, 1, -108, 0}";
+}
+);
+layerId = UUID0;
+width = 324;
+}
+);
+unicode = 013C;
+},
+{
+glyphname = Lcaron;
+layers = (
+{
+components = (
+{
+name = L;
+},
+{
+name = caroncomb.alt;
+transform = "{1, 0, 0, 1, 694, 94}";
+}
+);
+layerId = UUID0;
+width = 894;
+}
+);
+unicode = 013D;
+},
+{
+glyphname = lcaron;
+layers = (
+{
+components = (
+{
+name = l;
+},
+{
+name = caroncomb.alt;
+transform = "{1, 0, 0, 1, 228, 118}";
+}
+);
+layerId = UUID0;
+width = 438;
+}
+);
+unicode = 013E;
+},
+{
+glyphname = Nacute;
+layers = (
+{
+components = (
+{
+name = N;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 134, 286}";
+}
+);
+layerId = UUID0;
+width = 832;
+}
+);
+unicode = 0143;
+},
+{
+glyphname = nacute;
+layers = (
+{
+components = (
+{
+name = n;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 51, 0}";
+}
+);
+layerId = UUID0;
+width = 606;
+}
+);
+unicode = 0144;
+},
+{
+glyphname = Ncommaaccent;
+layers = (
+{
+components = (
+{
+name = N;
+},
+{
+name = commaaccentcomb;
+transform = "{1, 0, 0, 1, 146, 0}";
+}
+);
+layerId = UUID0;
+width = 832;
+}
+);
+unicode = 0145;
+},
+{
+glyphname = ncommaaccent;
+layers = (
+{
+components = (
+{
+name = n;
+},
+{
+name = commaaccentcomb;
+transform = "{1, 0, 0, 1, 38, 0}";
+}
+);
+layerId = UUID0;
+width = 606;
+}
+);
+unicode = 0146;
+},
+{
+glyphname = Ncaron;
+layers = (
+{
+components = (
+{
+name = N;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 147, 286}";
+}
+);
+layerId = UUID0;
+width = 832;
+}
+);
+unicode = 0147;
+},
+{
+glyphname = ncaron;
+layers = (
+{
+components = (
+{
+name = n;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 64, 0}";
+}
+);
+layerId = UUID0;
+width = 606;
+}
+);
+unicode = 0148;
+},
+{
+glyphname = Omacron;
+layers = (
+{
+components = (
+{
+name = O;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 167, 286}";
+}
+);
+layerId = UUID0;
+width = 870;
+}
+);
+unicode = 014C;
+},
+{
+glyphname = omacron;
+layers = (
+{
+components = (
+{
+name = o;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 2, 0}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 014D;
+},
+{
+glyphname = Ohungarumlaut;
+layers = (
+{
+components = (
+{
+name = O;
+},
+{
+name = hungarumlautcomb;
+transform = "{1, 0, 0, 1, 155, 286}";
+}
+);
+layerId = UUID0;
+width = 870;
+}
+);
+unicode = 0150;
+},
+{
+glyphname = ohungarumlaut;
+layers = (
+{
+components = (
+{
+name = o;
+},
+{
+name = hungarumlautcomb;
+transform = "{1, 0, 0, 1, -10, 0}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 0151;
+},
+{
+glyphname = Racute;
+layers = (
+{
+components = (
+{
+name = R;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 112, 286}";
+}
+);
+layerId = UUID0;
+width = 758;
+}
+);
+unicode = 0154;
+},
+{
+glyphname = racute;
+layers = (
+{
+components = (
+{
+name = r;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -58, 0}";
+}
+);
+layerId = UUID0;
+width = 439;
+}
+);
+unicode = 0155;
+},
+{
+glyphname = Rcommaaccent;
+layers = (
+{
+components = (
+{
+name = R;
+},
+{
+name = commaaccentcomb;
+transform = "{1, 0, 0, 1, 124, 0}";
+}
+);
+layerId = UUID0;
+width = 758;
+}
+);
+unicode = 0156;
+},
+{
+glyphname = rcommaaccent;
+layers = (
+{
+components = (
+{
+name = r;
+},
+{
+name = commaaccentcomb;
+transform = "{1, 0, 0, 1, -46, 0}";
+}
+);
+layerId = UUID0;
+width = 439;
+}
+);
+unicode = 0157;
+},
+{
+glyphname = Rcaron;
+layers = (
+{
+components = (
+{
+name = R;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 125, 286}";
+}
+);
+layerId = UUID0;
+width = 758;
+}
+);
+unicode = 0158;
+},
+{
+glyphname = rcaron;
+layers = (
+{
+components = (
+{
+name = r;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, -45, 0}";
+}
+);
+layerId = UUID0;
+width = 439;
+}
+);
+unicode = 0159;
+},
+{
+glyphname = Sacute;
+layers = (
+{
+components = (
+{
+name = S;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 32, 286}";
+}
+);
+layerId = UUID0;
+width = 627;
+}
+);
+unicode = 015A;
+},
+{
+glyphname = sacute;
+layers = (
+{
+components = (
+{
+name = s;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -58, 0}";
+}
+);
+layerId = UUID0;
+width = 438;
+}
+);
+unicode = 015B;
+},
+{
+glyphname = Scircumflex;
+layers = (
+{
+components = (
+{
+name = S;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, 45, 286}";
+}
+);
+layerId = UUID0;
+width = 627;
+}
+);
+unicode = 015C;
+},
+{
+glyphname = scircumflex;
+layers = (
+{
+components = (
+{
+name = s;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, -45, 0}";
+}
+);
+layerId = UUID0;
+width = 438;
+}
+);
+unicode = 015D;
+},
+{
+glyphname = Scedilla;
+layers = (
+{
+components = (
+{
+name = S;
+},
+{
+name = cedillacomb;
+transform = "{1, 0, 0, 1, 76, 0}";
+}
+);
+layerId = UUID0;
+width = 627;
+}
+);
+unicode = 015E;
+},
+{
+glyphname = scedilla;
+layers = (
+{
+components = (
+{
+name = s;
+},
+{
+name = cedillacomb;
+transform = "{1, 0, 0, 1, -14, 0}";
+}
+);
+layerId = UUID0;
+width = 438;
+}
+);
+unicode = 015F;
+},
+{
+glyphname = Scaron;
+layers = (
+{
+components = (
+{
+name = S;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 45, 286}";
+}
+);
+layerId = UUID0;
+width = 627;
+}
+);
+unicode = 0160;
+},
+{
+glyphname = scaron;
+layers = (
+{
+components = (
+{
+name = s;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, -45, 0}";
+}
+);
+layerId = UUID0;
+width = 438;
+}
+);
+unicode = 0161;
+},
+{
+glyphname = Tcedilla;
+layers = (
+{
+components = (
+{
+name = T;
+},
+{
+name = cedillacomb;
+transform = "{1, 0, 0, 1, 160, 0}";
+}
+);
+layerId = UUID0;
+width = 795;
+}
+);
+unicode = 0162;
+},
+{
+glyphname = tcedilla;
+layers = (
+{
+components = (
+{
+name = t;
+},
+{
+name = cedillacomb;
+transform = "{1, 0, 0, 1, -30, 0}";
+}
+);
+layerId = UUID0;
+width = 391;
+}
+);
+unicode = 0163;
+},
+{
+glyphname = Tcaron;
+layers = (
+{
+components = (
+{
+name = T;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 129, 286}";
+}
+);
+layerId = UUID0;
+width = 795;
+}
+);
+unicode = 0164;
+},
+{
+glyphname = tcaron;
+layers = (
+{
+components = (
+{
+name = t;
+},
+{
+name = caroncomb.alt;
+transform = "{1, 0, 0, 1, 188, 57}";
+}
+);
+layerId = UUID0;
+width = 391;
+}
+);
+unicode = 0165;
+},
+{
+glyphname = Utilde;
+layers = (
+{
+components = (
+{
+name = U;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, 190, 286}";
+}
+);
+layerId = UUID0;
+width = 863;
+}
+);
+unicode = 0168;
+},
+{
+glyphname = utilde;
+layers = (
+{
+components = (
+{
+name = u;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, 6, 0}";
+}
+);
+layerId = UUID0;
+width = 608;
+}
+);
+unicode = 0169;
+},
+{
+glyphname = Umacron;
+layers = (
+{
+components = (
+{
+name = U;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 198, 286}";
+}
+);
+layerId = UUID0;
+width = 863;
+}
+);
+unicode = 016A;
+},
+{
+glyphname = umacron;
+layers = (
+{
+components = (
+{
+name = u;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 14, 0}";
+}
+);
+layerId = UUID0;
+width = 608;
+}
+);
+unicode = 016B;
+},
+{
+glyphname = Uring;
+layers = (
+{
+components = (
+{
+name = U;
+},
+{
+name = ringcomb;
+transform = "{1, 0, 0, 1, 188, 286}";
+}
+);
+layerId = UUID0;
+width = 863;
+}
+);
+unicode = 016E;
+},
+{
+glyphname = uring;
+layers = (
+{
+components = (
+{
+name = u;
+},
+{
+name = ringcomb;
+transform = "{1, 0, 0, 1, 4, 0}";
+}
+);
+layerId = UUID0;
+width = 608;
+}
+);
+unicode = 016F;
+},
+{
+glyphname = Uhungarumlaut;
+layers = (
+{
+components = (
+{
+name = U;
+},
+{
+name = hungarumlautcomb;
+transform = "{1, 0, 0, 1, 186, 286}";
+}
+);
+layerId = UUID0;
+width = 863;
+}
+);
+unicode = 0170;
+},
+{
+glyphname = uhungarumlaut;
+layers = (
+{
+components = (
+{
+name = u;
+},
+{
+name = hungarumlautcomb;
+transform = "{1, 0, 0, 1, 2, 0}";
+}
+);
+layerId = UUID0;
+width = 608;
+}
+);
+unicode = 0171;
+},
+{
+glyphname = Wcircumflex;
+layers = (
+{
+components = (
+{
+name = W;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, 257, 286}";
+}
+);
+layerId = UUID0;
+width = 1047;
+}
+);
+unicode = 0174;
+},
+{
+glyphname = wcircumflex;
+layers = (
+{
+components = (
+{
+name = w;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, 89, 0}";
+}
+);
+layerId = UUID0;
+width = 725;
+}
+);
+unicode = 0175;
+},
+{
+glyphname = Ycircumflex;
+layers = (
+{
+components = (
+{
+name = Y;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, 123, 286}";
+}
+);
+layerId = UUID0;
+width = 716;
+}
+);
+unicode = 0176;
+},
+{
+glyphname = ycircumflex;
+layers = (
+{
+components = (
+{
+name = y;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, -20, 0}";
+}
+);
+layerId = UUID0;
+width = 452;
+}
+);
+unicode = 0177;
+},
+{
+glyphname = Ydieresis;
+layers = (
+{
+components = (
+{
+name = Y;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 117, 286}";
+}
+);
+layerId = UUID0;
+width = 716;
+}
+);
+unicode = 0178;
+},
+{
+glyphname = Zacute;
+layers = (
+{
+components = (
+{
+name = Z;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 80, 286}";
+}
+);
+layerId = UUID0;
+width = 717;
+}
+);
+unicode = 0179;
+},
+{
+glyphname = zacute;
+layers = (
+{
+components = (
+{
+name = z;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -47, 0}";
+}
+);
+layerId = UUID0;
+width = 465;
+}
+);
+unicode = 017A;
+},
+{
+glyphname = Zdotaccent;
+layers = (
+{
+components = (
+{
+name = Z;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 221, 286}";
+}
+);
+layerId = UUID0;
+width = 717;
+}
+);
+unicode = 017B;
+},
+{
+glyphname = zdotaccent;
+layers = (
+{
+components = (
+{
+name = z;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 94, 0}";
+}
+);
+layerId = UUID0;
+width = 465;
+}
+);
+unicode = 017C;
+},
+{
+glyphname = Zcaron;
+layers = (
+{
+components = (
+{
+name = Z;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 93, 286}";
+}
+);
+layerId = UUID0;
+width = 717;
+}
+);
+unicode = 017D;
+},
+{
+glyphname = zcaron;
+layers = (
+{
+components = (
+{
+name = z;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, -34, 0}";
+}
+);
+layerId = UUID0;
+width = 465;
+}
+);
+unicode = 017E;
+},
+{
+glyphname = Acaron;
+layers = (
+{
+components = (
+{
+name = A;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 133, 286}";
+}
+);
+layerId = UUID0;
+width = 795;
+}
+);
+unicode = 01CD;
+},
+{
+glyphname = acaron;
+layers = (
+{
+components = (
+{
+name = a;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, -15, 0}";
+}
+);
+layerId = UUID0;
+width = 507;
+}
+);
+unicode = 01CE;
+},
+{
+glyphname = Icaron;
+layers = (
+{
+components = (
+{
+name = I;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, -60, 286}";
+}
+);
+layerId = UUID0;
+width = 415;
+}
+);
+unicode = 01CF;
+},
+{
+glyphname = icaron;
+layers = (
+{
+components = (
+{
+name = idotless;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, -121, 0}";
+}
+);
+layerId = UUID0;
+width = 329;
+}
+);
+unicode = 01D0;
+},
+{
+glyphname = Ocaron;
+layers = (
+{
+components = (
+{
+name = O;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 168, 286}";
+}
+);
+layerId = UUID0;
+width = 870;
+}
+);
+unicode = 01D1;
+},
+{
+glyphname = ocaron;
+layers = (
+{
+components = (
+{
+name = o;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 3, 0}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 01D2;
+},
+{
+glyphname = Ucaron;
+layers = (
+{
+components = (
+{
+name = U;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 199, 286}";
+}
+);
+layerId = UUID0;
+width = 863;
+}
+);
+unicode = 01D3;
+},
+{
+glyphname = ucaron;
+layers = (
+{
+components = (
+{
+name = u;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 15, 0}";
+}
+);
+layerId = UUID0;
+width = 608;
+}
+);
+unicode = 01D4;
+},
+{
+glyphname = Udieresismacron;
+layers = (
+{
+components = (
+{
+name = U;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 193, 286}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 198, 520}";
+}
+);
+layerId = UUID0;
+width = 863;
+}
+);
+unicode = 01D5;
+},
+{
+glyphname = udieresismacron;
+layers = (
+{
+components = (
+{
+name = u;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 9, 0}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 14, 234}";
+}
+);
+layerId = UUID0;
+width = 608;
+}
+);
+unicode = 01D6;
+},
+{
+glyphname = Udieresisacute;
+layers = (
+{
+components = (
+{
+name = U;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 193, 286}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 186, 520}";
+}
+);
+layerId = UUID0;
+width = 863;
+}
+);
+unicode = 01D7;
+},
+{
+glyphname = udieresisacute;
+layers = (
+{
+components = (
+{
+name = u;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 9, 0}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 2, 234}";
+}
+);
+layerId = UUID0;
+width = 608;
+}
+);
+unicode = 01D8;
+},
+{
+glyphname = Udieresiscaron;
+layers = (
+{
+components = (
+{
+name = U;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 193, 286}";
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 199, 520}";
+}
+);
+layerId = UUID0;
+width = 863;
+}
+);
+unicode = 01D9;
+},
+{
+glyphname = udieresiscaron;
+layers = (
+{
+components = (
+{
+name = u;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 9, 0}";
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 15, 234}";
+}
+);
+layerId = UUID0;
+width = 608;
+}
+);
+unicode = 01DA;
+},
+{
+glyphname = Udieresisgrave;
+layers = (
+{
+components = (
+{
+name = U;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 193, 286}";
+},
+{
+name = gravecomb;
+transform = "{1, 0, 0, 1, 168, 520}";
+}
+);
+layerId = UUID0;
+width = 863;
+}
+);
+unicode = 01DB;
+},
+{
+glyphname = udieresisgrave;
+layers = (
+{
+components = (
+{
+name = u;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 9, 0}";
+},
+{
+name = gravecomb;
+transform = "{1, 0, 0, 1, -16, 234}";
+}
+);
+layerId = UUID0;
+width = 608;
+}
+);
+unicode = 01DC;
+},
+{
+glyphname = Adieresismacron;
+layers = (
+{
+components = (
+{
+name = A;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 127, 286}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 132, 520}";
+}
+);
+layerId = UUID0;
+width = 795;
+}
+);
+unicode = 01DE;
+},
+{
+glyphname = adieresismacron;
+layers = (
+{
+components = (
+{
+name = a;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, -21, 0}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, -16, 234}";
+}
+);
+layerId = UUID0;
+width = 507;
+}
+);
+unicode = 01DF;
+},
+{
+glyphname = Adotmacron;
+layers = (
+{
+components = (
+{
+name = A;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 261, 286}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 132, 523}";
+}
+);
+layerId = UUID0;
+width = 795;
+}
+);
+unicode = 01E0;
+},
+{
+glyphname = adotmacron;
+layers = (
+{
+components = (
+{
+name = a;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 113, 0}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, -16, 237}";
+}
+);
+layerId = UUID0;
+width = 507;
+}
+);
+unicode = 01E1;
+},
+{
+glyphname = AEmacron;
+layers = (
+{
+components = (
+{
+name = AE;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 281, 286}";
+}
+);
+layerId = UUID0;
+width = 1122;
+}
+);
+unicode = 01E2;
+},
+{
+glyphname = aemacron;
+layers = (
+{
+components = (
+{
+name = ae;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 109, 0}";
+}
+);
+layerId = UUID0;
+width = 733;
+}
+);
+unicode = 01E3;
+},
+{
+glyphname = Gcaron;
+layers = (
+{
+components = (
+{
+name = G;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 175, 286}";
+}
+);
+layerId = UUID0;
+width = 848;
+}
+);
+unicode = 01E6;
+},
+{
+glyphname = gcaron;
+layers = (
+{
+components = (
+{
+name = g;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 13, 0}";
+}
+);
+layerId = UUID0;
+width = 514;
+}
+);
+unicode = 01E7;
+},
+{
+glyphname = Kcaron;
+layers = (
+{
+components = (
+{
+name = K;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 152, 286}";
+}
+);
+layerId = UUID0;
+width = 799;
+}
+);
+unicode = 01E8;
+},
+{
+glyphname = kcaron;
+layers = (
+{
+components = (
+{
+name = k;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 30, 278}";
+}
+);
+layerId = UUID0;
+width = 546;
+}
+);
+unicode = 01E9;
+},
+{
+glyphname = jcaron;
+layers = (
+{
+components = (
+{
+name = jdotless;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, -194, 0}";
+}
+);
+layerId = UUID0;
+width = 308;
+}
+);
+unicode = 01F0;
+},
+{
+glyphname = Gacute;
+layers = (
+{
+components = (
+{
+name = G;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 162, 286}";
+}
+);
+layerId = UUID0;
+width = 848;
+}
+);
+unicode = 01F4;
+},
+{
+glyphname = gacute;
+layers = (
+{
+components = (
+{
+name = g;
+},
+{
+name = acutecomb;
+}
+);
+layerId = UUID0;
+width = 514;
+}
+);
+unicode = 01F5;
+},
+{
+glyphname = Ngrave;
+layers = (
+{
+components = (
+{
+name = N;
+},
+{
+name = gravecomb;
+transform = "{1, 0, 0, 1, 116, 286}";
+}
+);
+layerId = UUID0;
+width = 832;
+}
+);
+unicode = 01F8;
+},
+{
+glyphname = ngrave;
+layers = (
+{
+components = (
+{
+name = n;
+},
+{
+name = gravecomb;
+transform = "{1, 0, 0, 1, 33, 0}";
+}
+);
+layerId = UUID0;
+width = 606;
+}
+);
+unicode = 01F9;
+},
+{
+glyphname = Aringacute;
+layers = (
+{
+components = (
+{
+name = A;
+},
+{
+name = ringcomb;
+transform = "{1, 0, 0, 1, 122, 286}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 120, 572}";
+}
+);
+layerId = UUID0;
+width = 795;
+}
+);
+unicode = 01FA;
+},
+{
+glyphname = aringacute;
+layers = (
+{
+components = (
+{
+name = a;
+},
+{
+name = ringcomb;
+transform = "{1, 0, 0, 1, -26, 0}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -28, 286}";
+}
+);
+layerId = UUID0;
+width = 507;
+}
+);
+unicode = 01FB;
+},
+{
+glyphname = AEacute;
+layers = (
+{
+components = (
+{
+name = AE;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 269, 286}";
+}
+);
+layerId = UUID0;
+width = 1122;
+}
+);
+unicode = 01FC;
+},
+{
+glyphname = aeacute;
+layers = (
+{
+components = (
+{
+name = ae;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 97, 0}";
+}
+);
+layerId = UUID0;
+width = 733;
+}
+);
+unicode = 01FD;
+},
+{
+glyphname = Oslashacute;
+layers = (
+{
+components = (
+{
+name = Oslash;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 153, 286}";
+}
+);
+layerId = UUID0;
+width = 870;
+}
+);
+unicode = 01FE;
+},
+{
+glyphname = oslashacute;
+layers = (
+{
+components = (
+{
+name = oslash;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -12, 19}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 01FF;
+},
+{
+glyphname = Scommaaccent;
+layers = (
+{
+components = (
+{
+name = S;
+},
+{
+name = commaaccentcomb;
+transform = "{1, 0, 0, 1, 44, 0}";
+}
+);
+layerId = UUID0;
+width = 627;
+}
+);
+unicode = 0218;
+},
+{
+glyphname = scommaaccent;
+layers = (
+{
+components = (
+{
+name = s;
+},
+{
+name = commaaccentcomb;
+transform = "{1, 0, 0, 1, -46, 0}";
+}
+);
+layerId = UUID0;
+width = 438;
+}
+);
+unicode = 0219;
+},
+{
+glyphname = Tcommaaccent;
+layers = (
+{
+components = (
+{
+name = T;
+},
+{
+name = commaaccentcomb;
+transform = "{1, 0, 0, 1, 128, 0}";
+}
+);
+layerId = UUID0;
+width = 795;
+}
+);
+unicode = 021A;
+},
+{
+glyphname = tcommaaccent;
+layers = (
+{
+components = (
+{
+name = t;
+},
+{
+name = commaaccentcomb;
+transform = "{1, 0, 0, 1, -62, 0}";
+}
+);
+layerId = UUID0;
+width = 391;
+}
+);
+unicode = 021B;
+},
+{
+glyphname = Hcaron;
+layers = (
+{
+components = (
+{
+name = H;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 162, 286}";
+}
+);
+layerId = UUID0;
+width = 862;
+}
+);
+unicode = 021E;
+},
+{
+glyphname = hcaron;
+layers = (
+{
+components = (
+{
+name = h;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 33, 278}";
+}
+);
+layerId = UUID0;
+width = 598;
+}
+);
+unicode = 021F;
+},
+{
+glyphname = Adotaccent;
+layers = (
+{
+components = (
+{
+name = A;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 261, 286}";
+}
+);
+layerId = UUID0;
+width = 795;
+}
+);
+unicode = 0226;
+},
+{
+glyphname = adotaccent;
+layers = (
+{
+components = (
+{
+name = a;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 113, 0}";
+}
+);
+layerId = UUID0;
+width = 507;
+}
+);
+unicode = 0227;
+},
+{
+glyphname = Ecedilla;
+layers = (
+{
+components = (
+{
+name = E;
+},
+{
+name = cedillacomb;
+transform = "{1, 0, 0, 1, 162, 0}";
+}
+);
+layerId = UUID0;
+width = 785;
+}
+);
+unicode = 0228;
+},
+{
+glyphname = ecedilla;
+layers = (
+{
+components = (
+{
+name = e;
+},
+{
+name = cedillacomb;
+transform = "{1, 0, 0, 1, 16, 0}";
+}
+);
+layerId = UUID0;
+width = 488;
+}
+);
+unicode = 0229;
+},
+{
+glyphname = Odieresismacron;
+layers = (
+{
+components = (
+{
+name = O;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 162, 286}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 167, 520}";
+}
+);
+layerId = UUID0;
+width = 870;
+}
+);
+unicode = 022A;
+},
+{
+glyphname = odieresismacron;
+layers = (
+{
+components = (
+{
+name = o;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, -3, 0}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 2, 234}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 022B;
+},
+{
+glyphname = Otildemacron;
+layers = (
+{
+components = (
+{
+name = O;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, 159, 286}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 167, 512}";
+}
+);
+layerId = UUID0;
+width = 870;
+}
+);
+unicode = 022C;
+},
+{
+glyphname = otildemacron;
+layers = (
+{
+components = (
+{
+name = o;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, -6, 0}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 2, 226}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 022D;
+},
+{
+glyphname = Odotaccent;
+layers = (
+{
+components = (
+{
+name = O;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 296, 286}";
+}
+);
+layerId = UUID0;
+width = 870;
+}
+);
+unicode = 022E;
+},
+{
+glyphname = odotaccent;
+layers = (
+{
+components = (
+{
+name = o;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 131, 0}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 022F;
+},
+{
+glyphname = Odotaccentmacron;
+layers = (
+{
+components = (
+{
+name = O;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 296, 286}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 167, 523}";
+}
+);
+layerId = UUID0;
+width = 870;
+}
+);
+unicode = 0230;
+},
+{
+glyphname = odotaccentmacron;
+layers = (
+{
+components = (
+{
+name = o;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 131, 0}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 2, 237}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 0231;
+},
+{
+glyphname = Ymacron;
+layers = (
+{
+components = (
+{
+name = Y;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 122, 286}";
+}
+);
+layerId = UUID0;
+width = 716;
+}
+);
+unicode = 0232;
+},
+{
+glyphname = ymacron;
+layers = (
+{
+components = (
+{
+name = y;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, -21, 0}";
+}
+);
+layerId = UUID0;
+width = 452;
+}
+);
+unicode = 0233;
+},
+{
+glyphname = Bdotaccent;
+layers = (
+{
+components = (
+{
+name = B;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 213, 286}";
+}
+);
+layerId = UUID0;
+width = 723;
+}
+);
+unicode = 1E02;
+},
+{
+glyphname = bdotaccent;
+layers = (
+{
+components = (
+{
+name = b;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 113, 278}";
+}
+);
+layerId = UUID0;
+width = 567;
+}
+);
+unicode = 1E03;
+},
+{
+glyphname = Bdotbelow;
+layers = (
+{
+components = (
+{
+name = B;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 84, 0}";
+}
+);
+layerId = UUID0;
+width = 723;
+}
+);
+unicode = 1E04;
+},
+{
+glyphname = bdotbelow;
+layers = (
+{
+components = (
+{
+name = b;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, -16, 0}";
+}
+);
+layerId = UUID0;
+width = 567;
+}
+);
+unicode = 1E05;
+},
+{
+glyphname = Bmacronbelow;
+layers = (
+{
+components = (
+{
+name = B;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, 84, 0}";
+}
+);
+layerId = UUID0;
+width = 723;
+}
+);
+unicode = 1E06;
+},
+{
+glyphname = bmacronbelow;
+layers = (
+{
+components = (
+{
+name = b;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, -16, 0}";
+}
+);
+layerId = UUID0;
+width = 567;
+}
+);
+unicode = 1E07;
+},
+{
+glyphname = Ccedillaacute;
+layers = (
+{
+components = (
+{
+name = C;
+},
+{
+name = cedillacomb;
+transform = "{1, 0, 0, 1, 198, 0}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 116, 286}";
+}
+);
+layerId = UUID0;
+width = 758;
+}
+);
+unicode = 1E08;
+},
+{
+glyphname = ccedillaacute;
+layers = (
+{
+components = (
+{
+name = c;
+},
+{
+name = cedillacomb;
+transform = "{1, 0, 0, 1, 23, 0}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -27, 0}";
+}
+);
+layerId = UUID0;
+width = 480;
+}
+);
+unicode = 1E09;
+},
+{
+glyphname = Ddotaccent;
+layers = (
+{
+components = (
+{
+name = D;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 264, 286}";
+}
+);
+layerId = UUID0;
+width = 840;
+}
+);
+unicode = 1E0A;
+},
+{
+glyphname = ddotaccent;
+layers = (
+{
+components = (
+{
+name = d;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 163, 278}";
+}
+);
+layerId = UUID0;
+width = 582;
+}
+);
+unicode = 1E0B;
+},
+{
+glyphname = Ddotbelow;
+layers = (
+{
+components = (
+{
+name = D;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 135, 0}";
+}
+);
+layerId = UUID0;
+width = 840;
+}
+);
+unicode = 1E0C;
+},
+{
+glyphname = ddotbelow;
+layers = (
+{
+components = (
+{
+name = d;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 34, 0}";
+}
+);
+layerId = UUID0;
+width = 582;
+}
+);
+unicode = 1E0D;
+},
+{
+glyphname = Dmacronbelow;
+layers = (
+{
+components = (
+{
+name = D;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, 135, 0}";
+}
+);
+layerId = UUID0;
+width = 840;
+}
+);
+unicode = 1E0E;
+},
+{
+glyphname = dmacronbelow;
+layers = (
+{
+components = (
+{
+name = d;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, 34, 0}";
+}
+);
+layerId = UUID0;
+width = 582;
+}
+);
+unicode = 1E0F;
+},
+{
+glyphname = Dcedilla;
+layers = (
+{
+components = (
+{
+name = D;
+},
+{
+name = cedillacomb;
+transform = "{1, 0, 0, 1, 167, 0}";
+}
+);
+layerId = UUID0;
+width = 840;
+}
+);
+unicode = 1E10;
+},
+{
+glyphname = dcedilla;
+layers = (
+{
+components = (
+{
+name = d;
+},
+{
+name = cedillacomb;
+transform = "{1, 0, 0, 1, 66, 0}";
+}
+);
+layerId = UUID0;
+width = 582;
+}
+);
+unicode = 1E11;
+},
+{
+glyphname = Emacrongrave;
+layers = (
+{
+components = (
+{
+name = E;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 130, 286}";
+},
+{
+name = gravecomb;
+transform = "{1, 0, 0, 1, 100, 485}";
+}
+);
+layerId = UUID0;
+width = 785;
+}
+);
+unicode = 1E14;
+},
+{
+glyphname = emacrongrave;
+layers = (
+{
+components = (
+{
+name = e;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, -4, 0}";
+},
+{
+name = gravecomb;
+transform = "{1, 0, 0, 1, -34, 199}";
+}
+);
+layerId = UUID0;
+width = 488;
+}
+);
+unicode = 1E15;
+},
+{
+glyphname = Emacronacute;
+layers = (
+{
+components = (
+{
+name = E;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 130, 286}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 118, 485}";
+}
+);
+layerId = UUID0;
+width = 785;
+}
+);
+unicode = 1E16;
+},
+{
+glyphname = emacronacute;
+layers = (
+{
+components = (
+{
+name = e;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, -4, 0}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -16, 199}";
+}
+);
+layerId = UUID0;
+width = 488;
+}
+);
+unicode = 1E17;
+},
+{
+glyphname = Fdotaccent;
+layers = (
+{
+components = (
+{
+name = F;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 243, 286}";
+}
+);
+layerId = UUID0;
+width = 734;
+}
+);
+unicode = 1E1E;
+},
+{
+glyphname = fdotaccent;
+layers = (
+{
+components = (
+{
+name = f;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 109, 278}";
+}
+);
+layerId = UUID0;
+width = 362;
+}
+);
+unicode = 1E1F;
+},
+{
+glyphname = Gmacron;
+layers = (
+{
+components = (
+{
+name = G;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 174, 286}";
+}
+);
+layerId = UUID0;
+width = 848;
+}
+);
+unicode = 1E20;
+},
+{
+glyphname = gmacron;
+layers = (
+{
+components = (
+{
+name = g;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 12, 0}";
+}
+);
+layerId = UUID0;
+width = 514;
+}
+);
+unicode = 1E21;
+},
+{
+glyphname = Hdotaccent;
+layers = (
+{
+components = (
+{
+name = H;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 290, 286}";
+}
+);
+layerId = UUID0;
+width = 862;
+}
+);
+unicode = 1E22;
+},
+{
+glyphname = hdotaccent;
+layers = (
+{
+components = (
+{
+name = h;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 161, 278}";
+}
+);
+layerId = UUID0;
+width = 598;
+}
+);
+unicode = 1E23;
+},
+{
+glyphname = Hdotbelow;
+layers = (
+{
+components = (
+{
+name = H;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 161, 0}";
+}
+);
+layerId = UUID0;
+width = 862;
+}
+);
+unicode = 1E24;
+},
+{
+glyphname = hdotbelow;
+layers = (
+{
+components = (
+{
+name = h;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 32, 0}";
+}
+);
+layerId = UUID0;
+width = 598;
+}
+);
+unicode = 1E25;
+},
+{
+glyphname = Hdieresis;
+layers = (
+{
+components = (
+{
+name = H;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 156, 286}";
+}
+);
+layerId = UUID0;
+width = 862;
+}
+);
+unicode = 1E26;
+},
+{
+glyphname = hdieresis;
+layers = (
+{
+components = (
+{
+name = h;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 27, 278}";
+}
+);
+layerId = UUID0;
+width = 598;
+}
+);
+unicode = 1E27;
+},
+{
+glyphname = Hcedilla;
+layers = (
+{
+components = (
+{
+name = H;
+},
+{
+name = cedillacomb;
+transform = "{1, 0, 0, 1, 193, 0}";
+}
+);
+layerId = UUID0;
+width = 862;
+}
+);
+unicode = 1E28;
+},
+{
+glyphname = hcedilla;
+layers = (
+{
+components = (
+{
+name = h;
+},
+{
+name = cedillacomb;
+transform = "{1, 0, 0, 1, 64, 0}";
+}
+);
+layerId = UUID0;
+width = 598;
+}
+);
+unicode = 1E29;
+},
+{
+glyphname = Idieresisacute;
+layers = (
+{
+components = (
+{
+name = I;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, -66, 286}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -73, 520}";
+}
+);
+layerId = UUID0;
+width = 415;
+}
+);
+unicode = 1E2E;
+},
+{
+glyphname = idieresisacute;
+layers = (
+{
+components = (
+{
+name = idotless;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, -127, 0}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -134, 234}";
+}
+);
+layerId = UUID0;
+width = 329;
+}
+);
+unicode = 1E2F;
+},
+{
+glyphname = Kacute;
+layers = (
+{
+components = (
+{
+name = K;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 139, 286}";
+}
+);
+layerId = UUID0;
+width = 799;
+}
+);
+unicode = 1E30;
+},
+{
+glyphname = kacute;
+layers = (
+{
+components = (
+{
+name = k;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 17, 278}";
+}
+);
+layerId = UUID0;
+width = 546;
+}
+);
+unicode = 1E31;
+},
+{
+glyphname = Kdotbelow;
+layers = (
+{
+components = (
+{
+name = K;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 151, 0}";
+}
+);
+layerId = UUID0;
+width = 799;
+}
+);
+unicode = 1E32;
+},
+{
+glyphname = kdotbelow;
+layers = (
+{
+components = (
+{
+name = k;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 29, 0}";
+}
+);
+layerId = UUID0;
+width = 546;
+}
+);
+unicode = 1E33;
+},
+{
+glyphname = Kmacronbelow;
+layers = (
+{
+components = (
+{
+name = K;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, 151, 0}";
+}
+);
+layerId = UUID0;
+width = 799;
+}
+);
+unicode = 1E34;
+},
+{
+glyphname = kmacronbelow;
+layers = (
+{
+components = (
+{
+name = k;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, 29, 0}";
+}
+);
+layerId = UUID0;
+width = 546;
+}
+);
+unicode = 1E35;
+},
+{
+glyphname = Ldotbelow;
+layers = (
+{
+components = (
+{
+name = L;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 128, 0}";
+}
+);
+layerId = UUID0;
+width = 780;
+}
+);
+unicode = 1E36;
+},
+{
+glyphname = ldotbelow;
+layers = (
+{
+components = (
+{
+name = l;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, -108, 0}";
+}
+);
+layerId = UUID0;
+width = 324;
+}
+);
+unicode = 1E37;
+},
+{
+glyphname = Ldotbelowmacron;
+layers = (
+{
+components = (
+{
+name = L;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 128, 0}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 128, 286}";
+}
+);
+layerId = UUID0;
+width = 780;
+}
+);
+unicode = 1E38;
+},
+{
+glyphname = ldotbelowmacron;
+layers = (
+{
+components = (
+{
+name = l;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, -108, 0}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, -108, 278}";
+}
+);
+layerId = UUID0;
+width = 324;
+}
+);
+unicode = 1E39;
+},
+{
+glyphname = Lmacronbelow;
+layers = (
+{
+components = (
+{
+name = L;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, 128, 0}";
+}
+);
+layerId = UUID0;
+width = 780;
+}
+);
+unicode = 1E3A;
+},
+{
+glyphname = lmacronbelow;
+layers = (
+{
+components = (
+{
+name = l;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, -108, 0}";
+}
+);
+layerId = UUID0;
+width = 324;
+}
+);
+unicode = 1E3B;
+},
+{
+glyphname = Macute;
+layers = (
+{
+components = (
+{
+name = M;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 182, 286}";
+}
+);
+layerId = UUID0;
+width = 932;
+}
+);
+unicode = 1E3E;
+},
+{
+glyphname = macute;
+layers = (
+{
+components = (
+{
+name = m;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 158, 0}";
+}
+);
+layerId = UUID0;
+width = 869;
+}
+);
+unicode = 1E3F;
+},
+{
+glyphname = Mdotaccent;
+layers = (
+{
+components = (
+{
+name = M;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 323, 286}";
+}
+);
+layerId = UUID0;
+width = 932;
+}
+);
+unicode = 1E40;
+},
+{
+glyphname = mdotaccent;
+layers = (
+{
+components = (
+{
+name = m;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 299, 0}";
+}
+);
+layerId = UUID0;
+width = 869;
+}
+);
+unicode = 1E41;
+},
+{
+glyphname = Mdotbelow;
+layers = (
+{
+components = (
+{
+name = M;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 194, 0}";
+}
+);
+layerId = UUID0;
+width = 932;
+}
+);
+unicode = 1E42;
+},
+{
+glyphname = mdotbelow;
+layers = (
+{
+components = (
+{
+name = m;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 170, 0}";
+}
+);
+layerId = UUID0;
+width = 869;
+}
+);
+unicode = 1E43;
+},
+{
+glyphname = Ndotaccent;
+layers = (
+{
+components = (
+{
+name = N;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 275, 286}";
+}
+);
+layerId = UUID0;
+width = 832;
+}
+);
+unicode = 1E44;
+},
+{
+glyphname = ndotaccent;
+layers = (
+{
+components = (
+{
+name = n;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 192, 0}";
+}
+);
+layerId = UUID0;
+width = 606;
+}
+);
+unicode = 1E45;
+},
+{
+glyphname = Ndotbelow;
+layers = (
+{
+components = (
+{
+name = N;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 146, 0}";
+}
+);
+layerId = UUID0;
+width = 832;
+}
+);
+unicode = 1E46;
+},
+{
+glyphname = ndotbelow;
+layers = (
+{
+components = (
+{
+name = n;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 38, 0}";
+}
+);
+layerId = UUID0;
+width = 606;
+}
+);
+unicode = 1E47;
+},
+{
+glyphname = Nmacronbelow;
+layers = (
+{
+components = (
+{
+name = N;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, 146, 0}";
+}
+);
+layerId = UUID0;
+width = 832;
+}
+);
+unicode = 1E48;
+},
+{
+glyphname = nmacronbelow;
+layers = (
+{
+components = (
+{
+name = n;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, 38, 0}";
+}
+);
+layerId = UUID0;
+width = 606;
+}
+);
+unicode = 1E49;
+},
+{
+glyphname = Otildeacute;
+layers = (
+{
+components = (
+{
+name = O;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, 159, 286}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 155, 512}";
+}
+);
+layerId = UUID0;
+width = 870;
+}
+);
+unicode = 1E4C;
+},
+{
+glyphname = otildeacute;
+layers = (
+{
+components = (
+{
+name = o;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, -6, 0}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -10, 226}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 1E4D;
+},
+{
+glyphname = Otildedieresis;
+layers = (
+{
+components = (
+{
+name = O;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, 159, 286}";
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 162, 512}";
+}
+);
+layerId = UUID0;
+width = 870;
+}
+);
+unicode = 1E4E;
+},
+{
+glyphname = otildedieresis;
+layers = (
+{
+components = (
+{
+name = o;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, -6, 0}";
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, -3, 226}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 1E4F;
+},
+{
+glyphname = Omacrongrave;
+layers = (
+{
+components = (
+{
+name = O;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 167, 286}";
+},
+{
+name = gravecomb;
+transform = "{1, 0, 0, 1, 137, 485}";
+}
+);
+layerId = UUID0;
+width = 870;
+}
+);
+unicode = 1E50;
+},
+{
+glyphname = omacrongrave;
+layers = (
+{
+components = (
+{
+name = o;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 2, 0}";
+},
+{
+name = gravecomb;
+transform = "{1, 0, 0, 1, -28, 199}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 1E51;
+},
+{
+glyphname = Omacronacute;
+layers = (
+{
+components = (
+{
+name = O;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 167, 286}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 155, 485}";
+}
+);
+layerId = UUID0;
+width = 870;
+}
+);
+unicode = 1E52;
+},
+{
+glyphname = omacronacute;
+layers = (
+{
+components = (
+{
+name = o;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 2, 0}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -10, 199}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 1E53;
+},
+{
+glyphname = Pacute;
+layers = (
+{
+components = (
+{
+name = P;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 38, 286}";
+}
+);
+layerId = UUID0;
+width = 641;
+}
+);
+unicode = 1E54;
+},
+{
+glyphname = pacute;
+layers = (
+{
+components = (
+{
+name = p;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -24, 0}";
+}
+);
+layerId = UUID0;
+width = 570;
+}
+);
+unicode = 1E55;
+},
+{
+glyphname = Pdotaccent;
+layers = (
+{
+components = (
+{
+name = P;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 179, 286}";
+}
+);
+layerId = UUID0;
+width = 641;
+}
+);
+unicode = 1E56;
+},
+{
+glyphname = pdotaccent;
+layers = (
+{
+components = (
+{
+name = p;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 117, 0}";
+}
+);
+layerId = UUID0;
+width = 570;
+}
+);
+unicode = 1E57;
+},
+{
+glyphname = Rdotaccent;
+layers = (
+{
+components = (
+{
+name = R;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 253, 286}";
+}
+);
+layerId = UUID0;
+width = 758;
+}
+);
+unicode = 1E58;
+},
+{
+glyphname = rdotaccent;
+layers = (
+{
+components = (
+{
+name = r;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 83, 0}";
+}
+);
+layerId = UUID0;
+width = 439;
+}
+);
+unicode = 1E59;
+},
+{
+glyphname = Rdotbelow;
+layers = (
+{
+components = (
+{
+name = R;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 124, 0}";
+}
+);
+layerId = UUID0;
+width = 758;
+}
+);
+unicode = 1E5A;
+},
+{
+glyphname = rdotbelow;
+layers = (
+{
+components = (
+{
+name = r;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, -46, 0}";
+}
+);
+layerId = UUID0;
+width = 439;
+}
+);
+unicode = 1E5B;
+},
+{
+glyphname = Rdotbelowmacron;
+layers = (
+{
+components = (
+{
+name = R;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 124, 0}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 124, 286}";
+}
+);
+layerId = UUID0;
+width = 758;
+}
+);
+unicode = 1E5C;
+},
+{
+glyphname = rdotbelowmacron;
+layers = (
+{
+components = (
+{
+name = r;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, -46, 0}";
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, -46, 0}";
+}
+);
+layerId = UUID0;
+width = 439;
+}
+);
+unicode = 1E5D;
+},
+{
+glyphname = Rmacronbelow;
+layers = (
+{
+components = (
+{
+name = R;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, 124, 0}";
+}
+);
+layerId = UUID0;
+width = 758;
+}
+);
+unicode = 1E5E;
+},
+{
+glyphname = rmacronbelow;
+layers = (
+{
+components = (
+{
+name = r;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, -46, 0}";
+}
+);
+layerId = UUID0;
+width = 439;
+}
+);
+unicode = 1E5F;
+},
+{
+glyphname = Sdotaccent;
+layers = (
+{
+components = (
+{
+name = S;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 173, 286}";
+}
+);
+layerId = UUID0;
+width = 627;
+}
+);
+unicode = 1E60;
+},
+{
+glyphname = sdotaccent;
+layers = (
+{
+components = (
+{
+name = s;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 83, 0}";
+}
+);
+layerId = UUID0;
+width = 438;
+}
+);
+unicode = 1E61;
+},
+{
+glyphname = Sdotbelow;
+layers = (
+{
+components = (
+{
+name = S;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 44, 0}";
+}
+);
+layerId = UUID0;
+width = 627;
+}
+);
+unicode = 1E62;
+},
+{
+glyphname = sdotbelow;
+layers = (
+{
+components = (
+{
+name = s;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, -46, 0}";
+}
+);
+layerId = UUID0;
+width = 438;
+}
+);
+unicode = 1E63;
+},
+{
+glyphname = Sacutedotaccent;
+layers = (
+{
+components = (
+{
+name = S;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 32, 286}";
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 229, 574}";
+}
+);
+layerId = UUID0;
+width = 627;
+}
+);
+unicode = 1E64;
+},
+{
+glyphname = sacutedotaccent;
+layers = (
+{
+components = (
+{
+name = s;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, -58, 0}";
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 139, 288}";
+}
+);
+layerId = UUID0;
+width = 438;
+}
+);
+unicode = 1E65;
+},
+{
+glyphname = Scarondotaccent;
+layers = (
+{
+components = (
+{
+name = S;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, 45, 286}";
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 173, 540}";
+}
+);
+layerId = UUID0;
+width = 627;
+}
+);
+unicode = 1E66;
+},
+{
+glyphname = scarondotaccent;
+layers = (
+{
+components = (
+{
+name = s;
+},
+{
+name = caroncomb;
+transform = "{1, 0, 0, 1, -45, 0}";
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 83, 254}";
+}
+);
+layerId = UUID0;
+width = 438;
+}
+);
+unicode = 1E67;
+},
+{
+glyphname = Sdotbelowdotaccent;
+layers = (
+{
+components = (
+{
+name = S;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 44, 0}";
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 173, 286}";
+}
+);
+layerId = UUID0;
+width = 627;
+}
+);
+unicode = 1E68;
+},
+{
+glyphname = sdotbelowdotaccent;
+layers = (
+{
+components = (
+{
+name = s;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, -46, 0}";
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 83, 0}";
+}
+);
+layerId = UUID0;
+width = 438;
+}
+);
+unicode = 1E69;
+},
+{
+glyphname = Tdotaccent;
+layers = (
+{
+components = (
+{
+name = T;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 257, 286}";
+}
+);
+layerId = UUID0;
+width = 795;
+}
+);
+unicode = 1E6A;
+},
+{
+glyphname = tdotaccent;
+layers = (
+{
+components = (
+{
+name = t;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 67, 65}";
+}
+);
+layerId = UUID0;
+width = 391;
+}
+);
+unicode = 1E6B;
+},
+{
+glyphname = Tdotbelow;
+layers = (
+{
+components = (
+{
+name = T;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 128, 0}";
+}
+);
+layerId = UUID0;
+width = 795;
+}
+);
+unicode = 1E6C;
+},
+{
+glyphname = tdotbelow;
+layers = (
+{
+components = (
+{
+name = t;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, -62, 0}";
+}
+);
+layerId = UUID0;
+width = 391;
+}
+);
+unicode = 1E6D;
+},
+{
+glyphname = Tmacronbelow;
+layers = (
+{
+components = (
+{
+name = T;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, 128, 0}";
+}
+);
+layerId = UUID0;
+width = 795;
+}
+);
+unicode = 1E6E;
+},
+{
+glyphname = tmacronbelow;
+layers = (
+{
+components = (
+{
+name = t;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, -62, 0}";
+}
+);
+layerId = UUID0;
+width = 391;
+}
+);
+unicode = 1E6F;
+},
+{
+glyphname = Utildeacute;
+layers = (
+{
+components = (
+{
+name = U;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, 190, 286}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 186, 512}";
+}
+);
+layerId = UUID0;
+width = 863;
+}
+);
+unicode = 1E78;
+},
+{
+glyphname = utildeacute;
+layers = (
+{
+components = (
+{
+name = u;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, 6, 0}";
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 2, 226}";
+}
+);
+layerId = UUID0;
+width = 608;
+}
+);
+unicode = 1E79;
+},
+{
+glyphname = Umacrondieresis;
+layers = (
+{
+components = (
+{
+name = U;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 198, 286}";
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 193, 485}";
+}
+);
+layerId = UUID0;
+width = 863;
+}
+);
+unicode = 1E7A;
+},
+{
+glyphname = umacrondieresis;
+layers = (
+{
+components = (
+{
+name = u;
+},
+{
+name = macroncomb;
+transform = "{1, 0, 0, 1, 14, 0}";
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 9, 199}";
+}
+);
+layerId = UUID0;
+width = 608;
+}
+);
+unicode = 1E7B;
+},
+{
+glyphname = Vtilde;
+layers = (
+{
+components = (
+{
+name = V;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, 116, 286}";
+}
+);
+layerId = UUID0;
+width = 783;
+}
+);
+unicode = 1E7C;
+},
+{
+glyphname = vtilde;
+layers = (
+{
+components = (
+{
+name = v;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, -44, 0}";
+}
+);
+layerId = UUID0;
+width = 477;
+}
+);
+unicode = 1E7D;
+},
+{
+glyphname = Vdotbelow;
+layers = (
+{
+components = (
+{
+name = V;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 124, 0}";
+}
+);
+layerId = UUID0;
+width = 783;
+}
+);
+unicode = 1E7E;
+},
+{
+glyphname = vdotbelow;
+layers = (
+{
+components = (
+{
+name = v;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, -36, 0}";
+}
+);
+layerId = UUID0;
+width = 477;
+}
+);
+unicode = 1E7F;
+},
+{
+glyphname = Wgrave;
+layers = (
+{
+components = (
+{
+name = W;
+},
+{
+name = gravecomb;
+transform = "{1, 0, 0, 1, 226, 286}";
+}
+);
+layerId = UUID0;
+width = 1047;
+}
+);
+unicode = 1E80;
+},
+{
+glyphname = wgrave;
+layers = (
+{
+components = (
+{
+name = w;
+},
+{
+name = gravecomb;
+transform = "{1, 0, 0, 1, 58, 0}";
+}
+);
+layerId = UUID0;
+width = 725;
+}
+);
+unicode = 1E81;
+},
+{
+glyphname = Wacute;
+layers = (
+{
+components = (
+{
+name = W;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 244, 286}";
+}
+);
+layerId = UUID0;
+width = 1047;
+}
+);
+unicode = 1E82;
+},
+{
+glyphname = wacute;
+layers = (
+{
+components = (
+{
+name = w;
+},
+{
+name = acutecomb;
+transform = "{1, 0, 0, 1, 76, 0}";
+}
+);
+layerId = UUID0;
+width = 725;
+}
+);
+unicode = 1E83;
+},
+{
+glyphname = Wdieresis;
+layers = (
+{
+components = (
+{
+name = W;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 251, 286}";
+}
+);
+layerId = UUID0;
+width = 1047;
+}
+);
+unicode = 1E84;
+},
+{
+glyphname = wdieresis;
+layers = (
+{
+components = (
+{
+name = w;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 83, 0}";
+}
+);
+layerId = UUID0;
+width = 725;
+}
+);
+unicode = 1E85;
+},
+{
+glyphname = Wdotaccent;
+layers = (
+{
+components = (
+{
+name = W;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 385, 286}";
+}
+);
+layerId = UUID0;
+width = 1047;
+}
+);
+unicode = 1E86;
+},
+{
+glyphname = wdotaccent;
+layers = (
+{
+components = (
+{
+name = w;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 217, 0}";
+}
+);
+layerId = UUID0;
+width = 725;
+}
+);
+unicode = 1E87;
+},
+{
+glyphname = Wdotbelow;
+layers = (
+{
+components = (
+{
+name = W;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 256, 0}";
+}
+);
+layerId = UUID0;
+width = 1047;
+}
+);
+unicode = 1E88;
+},
+{
+glyphname = wdotbelow;
+layers = (
+{
+components = (
+{
+name = w;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 88, 0}";
+}
+);
+layerId = UUID0;
+width = 725;
+}
+);
+unicode = 1E89;
+},
+{
+glyphname = Xdotaccent;
+layers = (
+{
+components = (
+{
+name = X;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 236, 286}";
+}
+);
+layerId = UUID0;
+width = 744;
+}
+);
+unicode = 1E8A;
+},
+{
+glyphname = xdotaccent;
+layers = (
+{
+components = (
+{
+name = x;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 105, 0}";
+}
+);
+layerId = UUID0;
+width = 493;
+}
+);
+unicode = 1E8B;
+},
+{
+glyphname = Xdieresis;
+layers = (
+{
+components = (
+{
+name = X;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, 102, 286}";
+}
+);
+layerId = UUID0;
+width = 744;
+}
+);
+unicode = 1E8C;
+},
+{
+glyphname = xdieresis;
+layers = (
+{
+components = (
+{
+name = x;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, -29, 0}";
+}
+);
+layerId = UUID0;
+width = 493;
+}
+);
+unicode = 1E8D;
+},
+{
+glyphname = Ydotaccent;
+layers = (
+{
+components = (
+{
+name = Y;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 251, 286}";
+}
+);
+layerId = UUID0;
+width = 716;
+}
+);
+unicode = 1E8E;
+},
+{
+glyphname = ydotaccent;
+layers = (
+{
+components = (
+{
+name = y;
+},
+{
+name = dotaccentcomb;
+transform = "{1, 0, 0, 1, 108, 0}";
+}
+);
+layerId = UUID0;
+width = 452;
+}
+);
+unicode = 1E8F;
+},
+{
+glyphname = Zcircumflex;
+layers = (
+{
+components = (
+{
+name = Z;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, 93, 286}";
+}
+);
+layerId = UUID0;
+width = 717;
+}
+);
+unicode = 1E90;
+},
+{
+glyphname = zcircumflex;
+layers = (
+{
+components = (
+{
+name = z;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, -34, 0}";
+}
+);
+layerId = UUID0;
+width = 465;
+}
+);
+unicode = 1E91;
+},
+{
+glyphname = Zdotbelow;
+layers = (
+{
+components = (
+{
+name = Z;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 92, 0}";
+}
+);
+layerId = UUID0;
+width = 717;
+}
+);
+unicode = 1E92;
+},
+{
+glyphname = zdotbelow;
+layers = (
+{
+components = (
+{
+name = z;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, -35, 0}";
+}
+);
+layerId = UUID0;
+width = 465;
+}
+);
+unicode = 1E93;
+},
+{
+glyphname = Zmacronbelow;
+layers = (
+{
+components = (
+{
+name = Z;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, 92, 0}";
+}
+);
+layerId = UUID0;
+width = 717;
+}
+);
+unicode = 1E94;
+},
+{
+glyphname = zmacronbelow;
+layers = (
+{
+components = (
+{
+name = z;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, -35, 0}";
+}
+);
+layerId = UUID0;
+width = 465;
+}
+);
+unicode = 1E95;
+},
+{
+glyphname = hmacronbelow;
+layers = (
+{
+components = (
+{
+name = h;
+},
+{
+name = macronbelowcomb;
+transform = "{1, 0, 0, 1, 32, 0}";
+}
+);
+layerId = UUID0;
+width = 598;
+}
+);
+unicode = 1E96;
+},
+{
+glyphname = tdieresis;
+layers = (
+{
+components = (
+{
+name = t;
+},
+{
+name = dieresiscomb;
+transform = "{1, 0, 0, 1, -67, 65}";
+}
+);
+layerId = UUID0;
+width = 391;
+}
+);
+unicode = 1E97;
+},
+{
+glyphname = wring;
+layers = (
+{
+components = (
+{
+name = w;
+},
+{
+name = ringcomb;
+transform = "{1, 0, 0, 1, 78, 0}";
+}
+);
+layerId = UUID0;
+width = 725;
+}
+);
+unicode = 1E98;
+},
+{
+glyphname = yring;
+layers = (
+{
+components = (
+{
+name = y;
+},
+{
+name = ringcomb;
+transform = "{1, 0, 0, 1, -31, 0}";
+}
+);
+layerId = UUID0;
+width = 452;
+}
+);
+unicode = 1E99;
+},
+{
+glyphname = Adotbelow;
+layers = (
+{
+components = (
+{
+name = A;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 125, 0}";
+}
+);
+layerId = UUID0;
+width = 795;
+}
+);
+unicode = 1EA0;
+},
+{
+glyphname = adotbelow;
+layers = (
+{
+components = (
+{
+name = a;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 4, 0}";
+}
+);
+layerId = UUID0;
+width = 507;
+}
+);
+unicode = 1EA1;
+},
+{
+glyphname = Acircumflexdotbelow;
+layers = (
+{
+components = (
+{
+name = A;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 125, 0}";
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, 133, 286}";
+}
+);
+layerId = UUID0;
+width = 795;
+}
+);
+unicode = 1EAC;
+},
+{
+glyphname = acircumflexdotbelow;
+layers = (
+{
+components = (
+{
+name = a;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 4, 0}";
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, -15, 0}";
+}
+);
+layerId = UUID0;
+width = 507;
+}
+);
+unicode = 1EAD;
+},
+{
+glyphname = Edotbelow;
+layers = (
+{
+components = (
+{
+name = E;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 130, 0}";
+}
+);
+layerId = UUID0;
+width = 785;
+}
+);
+unicode = 1EB8;
+},
+{
+glyphname = edotbelow;
+layers = (
+{
+components = (
+{
+name = e;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, -16, 0}";
+}
+);
+layerId = UUID0;
+width = 488;
+}
+);
+unicode = 1EB9;
+},
+{
+glyphname = Etilde;
+layers = (
+{
+components = (
+{
+name = E;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, 122, 286}";
+}
+);
+layerId = UUID0;
+width = 785;
+}
+);
+unicode = 1EBC;
+},
+{
+glyphname = etilde;
+layers = (
+{
+components = (
+{
+name = e;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, -12, 0}";
+}
+);
+layerId = UUID0;
+width = 488;
+}
+);
+unicode = 1EBD;
+},
+{
+glyphname = Ecircumflexdotbelow;
+layers = (
+{
+components = (
+{
+name = E;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 130, 0}";
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, 131, 286}";
+}
+);
+layerId = UUID0;
+width = 785;
+}
+);
+unicode = 1EC6;
+},
+{
+glyphname = ecircumflexdotbelow;
+layers = (
+{
+components = (
+{
+name = e;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, -16, 0}";
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, -3, 0}";
+}
+);
+layerId = UUID0;
+width = 488;
+}
+);
+unicode = 1EC7;
+},
+{
+glyphname = Idotbelow;
+layers = (
+{
+components = (
+{
+name = I;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, -62, 0}";
+}
+);
+layerId = UUID0;
+width = 415;
+}
+);
+unicode = 1ECA;
+},
+{
+glyphname = idotbelow;
+layers = (
+{
+components = (
+{
+name = i;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, -103, 0}";
+}
+);
+layerId = UUID0;
+width = 329;
+}
+);
+unicode = 1ECB;
+},
+{
+glyphname = Odotbelow;
+layers = (
+{
+components = (
+{
+name = O;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 165, 0}";
+}
+);
+layerId = UUID0;
+width = 870;
+}
+);
+unicode = 1ECC;
+},
+{
+glyphname = odotbelow;
+layers = (
+{
+components = (
+{
+name = o;
+},
+{
+name = dotbelowcomb;
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 1ECD;
+},
+{
+glyphname = Ocircumflexdotbelow;
+layers = (
+{
+components = (
+{
+name = O;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 165, 0}";
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, 168, 286}";
+}
+);
+layerId = UUID0;
+width = 870;
+}
+);
+unicode = 1ED8;
+},
+{
+glyphname = ocircumflexdotbelow;
+layers = (
+{
+components = (
+{
+name = o;
+},
+{
+name = dotbelowcomb;
+},
+{
+name = circumflexcomb;
+transform = "{1, 0, 0, 1, 3, 0}";
+}
+);
+layerId = UUID0;
+width = 540;
+}
+);
+unicode = 1ED9;
+},
+{
+glyphname = Udotbelow;
+layers = (
+{
+components = (
+{
+name = U;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 164, 0}";
+}
+);
+layerId = UUID0;
+width = 863;
+}
+);
+unicode = 1EE4;
+},
+{
+glyphname = udotbelow;
+layers = (
+{
+components = (
+{
+name = u;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 30, 0}";
+}
+);
+layerId = UUID0;
+width = 608;
+}
+);
+unicode = 1EE5;
+},
+{
+glyphname = Ygrave;
+layers = (
+{
+components = (
+{
+name = Y;
+},
+{
+name = gravecomb;
+transform = "{1, 0, 0, 1, 92, 286}";
+}
+);
+layerId = UUID0;
+width = 716;
+}
+);
+unicode = 1EF2;
+},
+{
+glyphname = ygrave;
+layers = (
+{
+components = (
+{
+name = y;
+},
+{
+name = gravecomb;
+transform = "{1, 0, 0, 1, -51, 0}";
+}
+);
+layerId = UUID0;
+width = 452;
+}
+);
+unicode = 1EF3;
+},
+{
+glyphname = Ydotbelow;
+layers = (
+{
+components = (
+{
+name = Y;
+},
+{
+name = dotbelowcomb;
+transform = "{1, 0, 0, 1, 88, 0}";
+}
+);
+layerId = UUID0;
+width = 716;
+}
+);
+unicode = 1EF4;
+},
+{
+glyphname = Ytilde;
+layers = (
+{
+components = (
+{
+name = Y;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, 114, 286}";
+}
+);
+layerId = UUID0;
+width = 716;
+}
+);
+unicode = 1EF8;
+},
+{
+glyphname = ytilde;
+layers = (
+{
+components = (
+{
+name = y;
+},
+{
+name = tildecomb;
+transform = "{1, 0, 0, 1, -29, 0}";
+}
+);
+layerId = UUID0;
+width = 452;
+}
+);
+unicode = 1EF9;
+},
+{
+glyphname = Ldot;
+layers = (
+{
+components = (
+{
+name = L;
+},
+{
+name = periodcentered;
+transform = "{1, 0, 0, 1, 354, 0}";
+}
+);
+layerId = UUID0;
+width = 780;
+}
+);
+unicode = 013F;
+},
+{
+glyphname = ldot;
+layers = (
+{
+components = (
+{
+name = l;
+},
+{
+name = periodcentered;
+transform = "{1, 0, 0, 1, 234, 0}";
+}
+);
+layerId = UUID0;
+width = 466;
+}
+);
+unicode = 0140;
+},
+{
+glyphname = IJ;
+layers = (
+{
+components = (
+{
+name = I;
+},
+{
+name = J;
+transform = "{1, 0, 0, 1, 415, 0}";
+}
+);
+layerId = UUID0;
+width = 857;
+}
+);
+unicode = 0132;
+},
+{
+glyphname = ij;
+layers = (
+{
+components = (
+{
+name = i;
+},
+{
+name = j;
+transform = "{1, 0, 0, 1, 329, 0}";
+}
+);
+layerId = UUID0;
+width = 637;
+}
+);
+unicode = 0133;
+},
+{
+glyphname = Dcroat;
+layers = (
+{
+components = (
+{
+name = Eth;
+}
+);
+layerId = UUID0;
+width = 840;
+}
+);
+unicode = 0110;
+},
+{
+glyphname = ellipsis;
+layers = (
+{
+components = (
+{
+name = period;
+},
+{
+name = period;
+transform = "{1, 0, 0, 1, 206, 0}";
+},
+{
+name = period;
+transform = "{1, 0, 0, 1, 412, 0}";
+}
+);
+layerId = UUID0;
+width = 694;
+}
+);
+unicode = 2026;
 }
 );
 instances = (
@@ -15703,9 +22603,7 @@ name = Regular;
 }
 );
 keyboardIncrement = 0;
-manufacturer = "Cyreal (www.cyreal.org)";
-manufacturerURL = "http://cyreal.org";
 unitsPerEm = 1000;
-versionMajor = 1;
-versionMinor = 100;
+versionMajor = 2;
+versionMinor = 0;
 }
