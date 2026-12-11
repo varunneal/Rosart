@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rosart — Regular, Semibold &amp; Bold</title>
+<style>
+@font-face{font-family:Rosart;src:url(fonts/webfonts/Rosart-Regular.woff2);font-weight:400}
+@font-face{font-family:Rosart;src:url(fonts/webfonts/Rosart-SemiBold.woff2);font-weight:600}
+@font-face{font-family:Rosart;src:url(fonts/webfonts/Rosart-Bold.woff2);font-weight:700}
+*{box-sizing:border-box}
+body{background:#faf6eb;color:#241f19;margin:auto;width:min(90%,1150px);font:16px Rosart,serif;font-synthesis:none;--red:#ac3522}
+header,footer,.controls,label{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header,footer,.controls,small{font:600 11px/1.5 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+header,footer{padding:22px 0;border-bottom:1px solid}
+h1{font-size:clamp(44px,14.2vw,180px);text-align:center;letter-spacing:-.045em;line-height:1.2;margin:.26em 0 .4em}
+span,small,a{color:var(--red)}
+.controls{border-block:1px solid;padding:15px 0}
+input{accent-color:var(--red);width:130px}
+button{background:none;color:inherit;border:1px solid #ada798;padding:7px 12px;font:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer}
+button:hover{background:#efe8da}
+section{padding:26px 0;border-bottom:1px solid #beb6a7}
+.sample{font-size:var(--size,64px);line-height:1.28;margin:10px 0;overflow-wrap:anywhere;white-space:pre-wrap;min-height:1.28em}
+.sample:focus{outline:1px dashed var(--red);outline-offset:5px}
+.semibold{font-weight:600}
+.bold{font-weight:700}
+article{font-size:clamp(22px,3.9vw,51px);line-height:1.5;overflow-wrap:anywhere;padding:30px 0}
+footer{border-top:1px solid;border-bottom:none}
+</style>
+<header><span>Rosart</span>Type specimen &nbsp; / &nbsp; 01</header>
+<h1>Rosart <span>Type</span></h1>
+<div class="controls">
+Edit any line to compare
+<label>Size <input type="range" min="16" max="144" value="64"><output>64 px</output></label>
+<button>Reset</button>
+</div>
+<section><small>400 &nbsp; / &nbsp; Regular</small>
+<div class="sample" role="textbox" aria-label="Regular sample" contenteditable="plaintext-only" spellcheck="false"></div></section>
+<section><small>600 &nbsp; / &nbsp; Semibold</small>
+<div class="sample semibold" role="textbox" aria-label="Semibold sample" contenteditable="plaintext-only" spellcheck="false"></div></section>
+<section><small>700 &nbsp; / &nbsp; Bold</small>
+<div class="sample bold" role="textbox" aria-label="Bold sample" contenteditable="plaintext-only" spellcheck="false"></div></section>
+<article class="bold">
+ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>
+abcdefghijklmnopqrstuvwxyz<br>
+0123456789 &amp; æ œ ß Å É Ñ Ç ø ü<br>
+“À bientôt, Montréal!” — 42 €
+</article>
+<footer>Download Rosart Semibold <a href="fonts/otf/Rosart-SemiBold.otf" download>OpenType</a><a href="fonts/ttf/Rosart-SemiBold.ttf" download>TrueType</a><a href="fonts/webfonts/Rosart-SemiBold.woff2" download>WOFF2</a></footer>
+<footer>Download Rosart Bold <a href="fonts/otf/Rosart-Bold.otf" download>OpenType</a><a href="fonts/ttf/Rosart-Bold.ttf" download>TrueType</a><a href="fonts/webfonts/Rosart-Bold.woff2" download>WOFF2</a><a href="OFL.txt">License</a></footer>
+<script>
+const lines = [...document.querySelectorAll('.sample')];
+const slider = document.querySelector('input');
+function resize(){
+  document.body.style.setProperty('--size', slider.value+'px');
+  document.querySelector('output').value = slider.value+' px';
+}
+function reset(){
+  slider.value = innerWidth < 650 ? 32 : 64;
+  resize();
+  lines.forEach(line => line.textContent = 'The quiet art of printing.');
+}
+lines.forEach(line => line.oninput = () => {
+  const text = line.innerText;
+  for (const other of lines) {
+    if (other !== line) other.textContent = text;
+  }
+});
+slider.oninput = resize;
+document.querySelector('button').onclick = reset;
+reset();
+</script>
+</html>

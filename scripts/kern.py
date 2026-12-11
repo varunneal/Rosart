@@ -24,6 +24,26 @@ CHARS = (
 LEFT_ONLY = {"dcaron", "lcaron", "Lcaron", "tcaron", "Ldot", "ldot"}
 
 
+# Shared by all weights. Leave room for the expanded f terminal in Bold.
+# Values are absolute kerning in 1000 UPM. Accents need glyph exceptions
+# so a wide mark does not force extra space before the whole base class.
+F_CLASSES = {
+    "i": 20, "j": 30, "hkl": 105, "b": 135, "y": 25,
+    "BDEFHIKLNR": 95, "J": 60, "M": 80, "PT": 85,
+    "S": 30, "UX": 110, "VWY": 130, "Z": 30,
+}
+F_EXCEPTIONS = {
+    "î": 60, "ï": 130, "ì": 155, "ĩ": 115, "īĵǐ": 145, "ḯ": 135, "ǰ": 220,
+    "àȳ": 45, "äǟ": 30, "āǎ": 40, "č": 40, "èěēḕḗ": 25, "ë": 30,
+    "òōṑṓǒ": 20, "öȫūǔṻ": 10, "üǖǘǚǜ": 0, "řšṝṧ": 70, "ẗ": 80, "ù": 25, "ṽ": 30, "ẍÿ": 35,
+    "ỳ": 50, "ž": 60, "þ": 130, "ÐĐÞ": 90,
+    "!": 25, "?": 100, "’”": 45, "‘“": 35, "\"'": 65, "*": 75,
+    ")": 25, "]": 55, "[>": 20, "$": 65, "%°¹˙": 55, "8¼½": 50,
+    "¾¶": 70, "²": 90, "³": 80, "ª": 85, "º": 95, "|¦": 60,
+    "¥": 160, "⁄": 115, "¡£¯ˇ": 25, "¤": 45, "€": 30,
+}
+
+
 class Flat(BasePen):
     def __init__(self, glyphset):
         super().__init__(glyphset)
@@ -191,6 +211,13 @@ class Kerner:
                 k = self.kern(a, b)
                 if k:
                     table.setdefault(key_l(a), {})[key_r(b)] = k
+        f_pairs = table.setdefault(key_l("f"), {})
+        for chars, value in F_CLASSES.items():
+            for char in chars:
+                f_pairs[key_r(char)] = value
+        for chars, value in F_EXCEPTIONS.items():
+            for char in chars:
+                f_pairs[self.by_char[char]] = value
         self.font.kerning = {self.mid: table}
         return sum(len(v) for v in table.values())
 
